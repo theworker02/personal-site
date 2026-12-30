@@ -106,7 +106,7 @@ This site **is deployed with Netlify**. Config: `netlify.toml` + `@netlify/plugi
 - [CODEX.md](./CODEX.md) — Codex / agent project instructions
 - [ACQUISITION.md](./ACQUISITION.md) — acquisition, sale, customization
 - [SECURITY.md](./SECURITY.md) — hardening, secrets, limits of obfuscation
-- [LICENSE](./LICENSE) — proprietary rights
+- [LICENSE](./LICENSE) — MIT
 - [ARCHITECTURE.md](./ARCHITECTURE.md)
 - [DESIGN_SYSTEM.md](./DESIGN_SYSTEM.md) — graphite editorial design system
 - [DESIGN_REFERENCE.md](./DESIGN_REFERENCE.md)

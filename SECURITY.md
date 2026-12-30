@@ -18,7 +18,7 @@ Email `matthewlooney5@gmail.com` with subject prefix `[SECURITY]`.
 | Public API rate limits + `Cache-Control: no-store` | `src/lib/security/*`, all `/api/*` |
 | Health endpoint minimized in production | `src/app/api/health` |
 | GitHub token / sync errors sanitized; `server-only` sync module | `src/lib/github/sync.ts` |
-| Proprietary license | [LICENSE](./LICENSE) |
+| MIT license | [LICENSE](./LICENSE) |
 
 ## What obfuscation cannot do
 
